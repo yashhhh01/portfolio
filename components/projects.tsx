@@ -8,9 +8,9 @@ const projects = [
     techStack: ["HTML", "CSS", "JAVASCRIPT","PYTHON"],
   },
   {
-    title: "Cryptocurrency Exchanger",
+    title: "Crypto Price Tracking",
     description:
-      "A platform where users can buy and sell cryptocurrencies. Features a clean interface with real-time data and secure transaction handling.",
+      "CryptoTrack to solve the problem of fragmented crypto price tracking. The app uses real-time APIs to fetch live data, provides an intuitive dashboard for analysis.",
     techStack: ["HTML", "CSS", "JavaScript"],
   },
 ]
