@@ -5,7 +5,7 @@ const projects = [
     title: "MindMate",
     description:
       "A stigma-free platform that supports students dealing with stress and depression. Built to provide accessible mental health resources and community support.",
-    techStack: ["React", "APIs"],
+    techStack: ["HTML", "CSS", "JAVASCRIPT","PYTHON"],
   },
   {
     title: "Cryptocurrency Exchanger",
