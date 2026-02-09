@@ -11,7 +11,7 @@ const projects = [
     title: "Crypto Price Tracking",
     description:
       "CryptoTrack to solve the problem of fragmented crypto price tracking. The app uses real-time APIs to fetch live data, provides an intuitive dashboard for analysis.",
-    techStack: ["HTML", "CSS", "JavaScript"],
+    techStack: ["REACT", "APIs"],
   },
 ]
 
